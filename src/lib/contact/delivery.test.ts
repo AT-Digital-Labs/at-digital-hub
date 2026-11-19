@@ -12,7 +12,7 @@ const inquiry: Inquiry = {
   name: "Alex Rivera",
   email: "alex@example.com",
   company: "Acme",
-  service: "unexoro-demo",
+  service: "uro-demo",
   message: "Interested in a demo.\nSecond line.",
 };
 
@@ -51,8 +51,8 @@ describe("buildInquiryEmail", () => {
   it("includes the message and the service label in the body", () => {
     const { text, subject } = buildInquiryEmail(inquiry);
     expect(text).toContain("Interested in a demo.");
-    expect(text).toContain("Unexoro Product Demo");
-    expect(subject).toContain("Unexoro Product Demo");
+    expect(text).toContain("Uro Product Demo");
+    expect(subject).toContain("Uro Product Demo");
   });
 });
 

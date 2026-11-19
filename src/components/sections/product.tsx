@@ -63,7 +63,7 @@ export function Product() {
           </div>
 
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-            <ServiceLink service="unexoro-demo" className={buttonStyles("primary", "w-full sm:w-auto")}>
+            <ServiceLink service="uro-demo" className={buttonStyles("primary", "w-full sm:w-auto")}>
               {product.cta}
               <ArrowIcon />
             </ServiceLink>

@@ -6,7 +6,7 @@ export const SERVICE_VALUES = [
   "mobile-development",
   "application-development",
   "ai-automation",
-  "unexoro-demo",
+  "uro-demo",
   "not-sure",
 ] as const;
 
@@ -17,7 +17,7 @@ export const serviceOptions: ReadonlyArray<{ value: ServiceValue; label: string 
   { value: "mobile-development", label: "Mobile Development" },
   { value: "application-development", label: "Application Development" },
   { value: "ai-automation", label: "AI Automation" },
-  { value: "unexoro-demo", label: `${siteConfig.product.name} Product Demo` },
+  { value: "uro-demo", label: `${siteConfig.product.name} Product Demo` },
   { value: "not-sure", label: "Not sure yet" },
 ];
 

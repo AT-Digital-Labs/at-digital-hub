@@ -74,7 +74,7 @@ export const services = {
 export type ModuleAvailability = "unspecified" | "planned" | "in-development" | "available";
 
 export interface ProductLine {
-  /** Suffix after the product family name, e.g. "HRIS" → "Unexoro HRIS". */
+  /** Suffix after the product family name, e.g. "HRIS" → "Uro HRIS". */
   suffix: string;
   scope: string;
   /**

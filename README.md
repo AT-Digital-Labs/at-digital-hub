@@ -60,7 +60,7 @@ See [`.env.example`](.env.example). Nothing is committed with real values.
 | `NEXT_PUBLIC_TURNSTILE_SITE_KEY` | No (recommended) | Cloudflare Turnstile site key. The form shows a CAPTCHA **only when both** Turnstile keys are set. |
 | `TURNSTILE_SECRET_KEY` | No (recommended) | Server-only Turnstile secret, used to verify each token. Never prefix with `NEXT_PUBLIC_`. |
 | `NEXT_PUBLIC_CONTACT_EMAIL` | No | Shown as a direct contact option **only if set**. |
-| `NEXT_PUBLIC_UNEXORO_URL` | No | Renders an "Explore Unexoro" button **only if set** (https). |
+| `NEXT_PUBLIC_URO_URL` | No | Renders an "Explore Uro" button **only if set** (https). |
 | `NEXT_PUBLIC_LINKEDIN_URL` / `_FACEBOOK_URL` / `_GITHUB_URL` | No | Footer links and Organization `sameAs`, **only if set**. |
 | `NEXT_PUBLIC_PRIVACY_URL` / `_TERMS_URL` | No | Footer policy links, **only if set**. |
 
@@ -127,12 +127,12 @@ Custom domains attached to a *Preview* environment inherit this too. Optionally 
 | Item | Why it's needed |
 | --- | --- |
 | Logo-derived assets | The header, footer and Organization JSON-LD use the approved logo (`public/images/logo.png`, trimmed to `public/brand/logo.png` plus a white-lettering `logo-on-dark.png`). The favicons (`public/favicon-light.ico`, `favicon-dark.ico`) are the supplied files, served by colour scheme. The Apple touch icon is still an interim red "AT" monogram and the social preview (`opengraph-image.tsx`) is generated from text. Replace both with logo-based versions. If the logo changes, regenerate the two files in `public/brand/`. |
-| Real Unexoro screenshots | All product visuals are **illustrative HTML/CSS with sample data**, labelled "Illustrative concept · Sample data." Swap in real, approved screenshots (use `next/image` with set dimensions) and drop the label when they are real. |
+| Real Uro screenshots | All product visuals are **illustrative HTML/CSS with sample data**, labelled "Illustrative concept · Sample data." Swap in real, approved screenshots (use `next/image` with set dimensions) and drop the label when they are real. |
 | Production domain | Required as `NEXT_PUBLIC_SITE_URL`. |
 | Email delivery details | Verified sending domain, Resend API key, destination inbox. |
 | Spam protection | Cloudflare Turnstile site key and secret; a Vercel Firewall rate-limit rule. |
 | Public contact details | Optional: public email, social profiles, privacy policy and terms. A privacy policy is advisable because the form collects personal data. |
-| Unexoro product URL | Optional; no "Explore Unexoro" button is shown until it exists. |
+| Uro product URL | Optional; no "Explore Uro" button is shown until it exists. |
 | Confirmed module status | Optional: set each module's `availability` in `content.ts` when verified. |
 | Content review | Process explanations, engineering principles and the connected-workflow copy are drafted to the brief; confirm they match how you actually work. |
 

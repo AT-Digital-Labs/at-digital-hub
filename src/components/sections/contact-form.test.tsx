@@ -68,14 +68,14 @@ describe("ContactForm", () => {
   it("preselects the service when a service or demo CTA requests it", () => {
     render(<ContactForm deliveryAvailable />);
     act(() => {
-      window.dispatchEvent(new CustomEvent(PRESELECT_EVENT, { detail: "unexoro-demo" }));
+      window.dispatchEvent(new CustomEvent(PRESELECT_EVENT, { detail: "uro-demo" }));
     });
-    expect(screen.getByLabelText("Service of interest")).toHaveValue("unexoro-demo");
+    expect(screen.getByLabelText("Service of interest")).toHaveValue("uro-demo");
 
     act(() => {
       window.dispatchEvent(new CustomEvent(PRESELECT_EVENT, { detail: "not-a-service" }));
     });
-    expect(screen.getByLabelText("Service of interest")).toHaveValue("unexoro-demo");
+    expect(screen.getByLabelText("Service of interest")).toHaveValue("uro-demo");
   });
 
   it("sends valid input with timing and idempotency fields, announces success and offers a new message", async () => {

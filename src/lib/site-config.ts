@@ -54,15 +54,15 @@ export const siteConfig = {
   tagline: "Practical software. Connected operations.",
   title: "AT Digital Hub | Software Development & AI Automation",
   description:
-    "AT Digital Hub builds websites, mobile apps, custom business applications, and AI automation in Cebu, Philippines. Discover our services and the Unexoro business products.",
+    "AT Digital Hub builds websites, mobile apps, custom business applications, and AI automation in Cebu, Philippines. Discover our services and the Uro business products.",
   location: { city: "Cebu", country: "Philippines", countryCode: "PH" },
   locale: "en_PH",
 
   product: {
     /** Change here to rename the product everywhere. */
-    name: "Unexoro",
-    /** Set only when a real product destination exists; no "Explore" link is rendered otherwise. */
-    url: httpsUrl(process.env.NEXT_PUBLIC_UNEXORO_URL),
+    name: "Uro",
+    /** Product login. NEXT_PUBLIC_URO_URL overrides it; no "Explore" link is rendered if this is undefined. */
+    url: httpsUrl(process.env.NEXT_PUBLIC_URO_URL) ?? "https://app.uroerp.com/login",
   },
 
   contact: {
